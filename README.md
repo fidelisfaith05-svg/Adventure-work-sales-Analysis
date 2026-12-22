@@ -47,3 +47,4 @@ RECOMMENDATIONS..
 CONCLUSION
 
 This analysis demonstrates the ability to transform raw sales data into meaningful business insights. It highlights sales trends, product performance, customer contribution, profitability, and key customer segments that require management attention.
+![Adventure Works Dashboard](adventureworksdashboard.png)
